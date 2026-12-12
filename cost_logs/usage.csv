@@ -715,3 +715,4 @@ timestamp_utc,run_id,stage,provider,model,units,unit_type,cost_usd,notes
 2026-12-10T03:24:26Z,2026-09-07-PM-20261210T032418Z,stage5_visual_generation,pollinations,pollinations-flux,4,assets,0.000000,stills summary - see per-asset rows above
 2026-12-10T03:24:26Z,2026-09-07-PM-20261210T032418Z,run_stage_bc,manual-flow,veo-3.1-lite,30,flow_credits_assumed,0.000000,"3 hero clips manually generated in Flow, consumed from clip-pool (2026-09-07-PM-1.mp4, 2026-09-07-PM-2.mp4, 2026-09-07-PM-3.mp4)"
 2026-12-10T03:24:27Z,2026-09-07-PM-20261210T032418Z,stage3_voiceover,edge-tts,en-IN-NeerjaNeural,81,characters,0.000000,free/local TTS
+2026-12-12T05:59:43Z,2026-09-07-PM-20261212T055940Z,stage5_visual_generation,pollinations,flux,1,image_generation,0.000000,"still - free, no API key"
